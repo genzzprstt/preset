@@ -1,0 +1,77 @@
+{
+ "profile": {
+  "name": "G.Prstt",
+  "handle": "@g.prst",
+  "bio": "Preset",
+  "socials": [
+   {
+    "id": "s1",
+    "label": "TikTok",
+    "url": "https://www.tiktok.com/@g.prst"
+   }
+  ]
+ },
+ "categories": [
+  {
+   "id": "c1",
+   "name": "Transisi"
+  },
+  {
+   "id": "c2",
+   "name": "Glitch"
+  },
+  {
+   "id": "c3",
+   "name": "Efek"
+  },
+  {
+   "id": "c4",
+   "name": "Teks"
+  }
+ ],
+ "presets": [
+  {
+   "id": "p1",
+   "name": "Glitch RGB Split",
+   "desc": "Pecahan warna merah, hijau, biru yang pas buat beat drop.",
+   "cat": "c2",
+   "url": "https://alight.link/contoh-glitch-rgb"
+  },
+  {
+   "id": "p2",
+   "name": "Whip Zoom Transisi",
+   "desc": "Zoom cepat dengan blur arah, sambung dua klip tanpa jeda.",
+   "cat": "c1",
+   "url": "https://alight.link/contoh-whip-zoom"
+  },
+  {
+   "id": "p3",
+   "name": "Velocity Smooth",
+   "desc": "Kecepatan naik turun halus untuk edit slow ke cepat.",
+   "cat": "c3",
+   "url": "https://alight.link/contoh-velocity"
+  },
+  {
+   "id": "p4",
+   "name": "Shake Beat Halus",
+   "desc": "Getar kamera ringan yang bisa diulang di tiap ketukan.",
+   "cat": "c3",
+   "url": "https://alight.link/contoh-shake"
+  },
+  {
+   "id": "p5",
+   "name": "Teks Pop Kinetik",
+   "desc": "Teks muncul membesar lalu mengendap, cocok untuk lirik.",
+   "cat": "c4",
+   "url": "https://alight.link/contoh-teks-pop"
+  },
+  {
+   "id": "p6",
+   "name": "Slide Wipe Bersih",
+   "desc": "Geser horizontal dengan tepi tajam untuk intro dan outro.",
+   "cat": "c1",
+   "url": "https://alight.link/contoh-slide-wipe"
+  }
+ ],
+ "games": []
+}
